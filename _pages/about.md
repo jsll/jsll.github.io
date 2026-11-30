@@ -27,7 +27,7 @@ At Turku I also work on vision-language-action (VLA) models, which turn camera i
 
 ## Bio
 
-I worked as a postdoctoral researcher from 2022-2025 with Danica Kragic in the [Robotics, Perception and Learning Lab (RPL)](https://www.kth.se/is/rpl) at KTH in Stockholm, Sweden.
+I worked as a postdoctoral researcher from 2022-2025 with Danica Kragic in the [Robotics, Perception and Learning Lab (RPL)](https://www.kth.se/is/rpl) at KTH in Stockholm, Sweden. There I worked on diffusion models that generate grasps for multi-fingered robot hands, and on estimating the 3D shape of cloth from camera images. I co-supervised three PhD students, two of whom graduated in 2025, and was a teaching assistant on the Reinforcement Learning course. I also organized the [RPL Summer School 2024](https://summer-school.rpl.eecs.kth.se/rpl-summer-school-2024/), which had 80 international participants.
 
 I did my Ph.D. in the [Intelligent Robotics group](https://irobotics.aalto.fi/) at [Aalto University](https://www.aalto.fi/en) (Finland) under the supervision of [Prof. Ville Kyrki](https://people.aalto.fi/ville.kyrki) and [Dr. Francesco Verdoja](https://fverdoja.github.io/). My [Ph.D. thesis](https://aaltodoc.aalto.fi/bitstream/handle/123456789/112725/isbn9789526406824.pdf?sequence=1) addressed the problem of probabilistic 6-degree-of-freedom multi-finger grasping of objects in clutter. My solution was to explicitly shape-complete each object in the scene using deep learning, and plan grasps on those reconstructions. I also focused on using physics simulators to gather synthetic data for training deep networks.
 
