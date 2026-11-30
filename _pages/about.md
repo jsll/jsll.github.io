@@ -2,7 +2,6 @@
 layout: about
 title: About
 permalink: /
-subtitle: Assistant Professor (tenure track) in Robotics and Machine Learning @ <a href="https://www.utu.fi/fi">University of Turku</a>.
 
 profile:
   align: right
@@ -20,7 +19,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I'm Jens Lundell, an Assistant Professor in Robotics at the [University of Turku](https://www.utu.fi/en), Finland, where I founded the Manipulus Lab.
+I'm an Assistant Professor in Robotics at the [University of Turku](https://www.utu.fi/en), Finland, where I founded the Manipulus Lab.
 
 I work on how robots **grasp and handle objects they cannot fully see**, such as items in a cluttered pile or a garment folded over itself. I build generative models that propose grasps for two-finger grippers and multi-fingered hands, and methods that estimate the shape of cloth and other objects from camera images and touch. The selected papers below show examples.
 
