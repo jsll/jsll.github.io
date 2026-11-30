@@ -19,11 +19,11 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I'm an Assistant Professor in Robotics at the [University of Turku](https://www.utu.fi/en), Finland, where I founded the Manipulus Lab.
+I'm an Assistant Professor in Robotics at [University of Turku](https://www.utu.fi/en) (UTU), Finland, where I founded the Manipulus Lab.
 
 I work on how robots **grasp and handle objects they cannot fully see**, such as items in a cluttered pile or a garment folded over itself. I build generative models that propose grasps for two-finger grippers and multi-fingered hands, and methods that estimate the shape of cloth and other objects from camera images and touch. The selected papers below show examples.
 
-At Turku I also work on vision-language-action (VLA) models, which turn camera images and written instructions into robot actions, so that one model can control robots with different grippers and hands.
+At UTU I also work on vision-language-action (VLA) models, which turn camera images and written instructions into robot actions, so that one model can control robots with different grippers and hands.
 
 ## Bio
 
